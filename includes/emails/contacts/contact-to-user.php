@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+
 <head>
     <meta charset="utf-8"> <!-- utf-8 funciona para la mayoria de los casos -->
     <meta name="viewport" content="width=device-width"> <!-- Forzar la escala inicial no deberia ser necesario -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Use la ultima version (edge) del motor de renderizado IE -->
-    <meta name="x-apple-disable-message-reformatting">  <!-- Deshabilite la escala automatica en iOS 10 Mail por completo -->
+    <meta name="x-apple-disable-message-reformatting"> <!-- Deshabilite la escala automatica en iOS 10 Mail por completo -->
     <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no"> <!-- Dile a iOS que no enlace automaticamente ciertas cadenas de texto. -->
     <title>{name_client}</title> <!-- La etiqueta del titulo se muestra en las notificaciones por correo electronico, como Android 4.4. -->
 
@@ -29,147 +30,160 @@
 
     <!-- CSS Reset : BEGIN -->
     <style>
-
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap');
 
         /* cyrillic-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 300;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gTD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gTD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
         }
+
         /* cyrillic */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 300;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3g3D_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3g3D_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
         }
+
         /* vietnamese */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 300;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gbD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gbD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
         }
+
         /* latin-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 300;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gfD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gfD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
         }
+
         /* latin */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 300;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gnD_vx3rCs.woff2) format('woff2');
-          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gnD_vx3rCs.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
+
         /* cyrillic-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 400;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WRhyyTh89ZNpQ.woff2) format('woff2');
-          unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WRhyyTh89ZNpQ.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
         }
+
         /* cyrillic */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 400;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459W1hyyTh89ZNpQ.woff2) format('woff2');
-          unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459W1hyyTh89ZNpQ.woff2) format('woff2');
+            unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
         }
+
         /* vietnamese */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 400;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WZhyyTh89ZNpQ.woff2) format('woff2');
-          unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WZhyyTh89ZNpQ.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
         }
+
         /* latin-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 400;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WdhyyTh89ZNpQ.woff2) format('woff2');
-          unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WdhyyTh89ZNpQ.woff2) format('woff2');
+            unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
         }
+
         /* latin */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 400;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2) format('woff2');
-          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
+
         /* cyrillic-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 700;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gTD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gTD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
         }
+
         /* cyrillic */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 700;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3g3D_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3g3D_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
         }
+
         /* vietnamese */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 700;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gbD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gbD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
         }
+
         /* latin-ext */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 700;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gfD_vx3rCubqg.woff2) format('woff2');
-          unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gfD_vx3rCubqg.woff2) format('woff2');
+            unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
         }
+
         /* latin */
         @font-face {
-          font-family: 'Montserrat';
-          font-style: normal;
-          font-weight: 700;
-          font-display: swap;
-          src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gnD_vx3rCs.woff2) format('woff2');
-          unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+            font-family: 'Montserrat';
+            font-style: normal;
+            font-weight: 700;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gnD_vx3rCs.woff2) format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
 
         /* Que hace: elimina espacios alrededor del dise&ntilde;o de correo electronico agregado por algunos clientes de correo electronico. */
-/* Cuidado: puede eliminar el relleno / margen y agregar un color de fondo para componer una ventana de respuesta. */
+        /* Cuidado: puede eliminar el relleno / margen y agregar un color de fondo para componer una ventana de respuesta. */
         html,
         body {
             margin: 0 auto !important;
@@ -190,7 +204,8 @@
         }
 
         /* Que hace: obliga a los clientes de correo Samsung Android a usar toda la ventana grafica */
-        #MessageViewBody, #MessageWebViewDiv{
+        #MessageViewBody,
+        #MessageWebViewDiv {
             width: 100% !important;
         }
 
@@ -203,7 +218,7 @@
 
         /* Que hace: reemplaza el estilo de negrita predeterminado. */
         th {
-          font-weight: normal;
+            font-weight: normal;
         }
 
         /* Que hace: soluciona el problema de relleno del webkit. */
@@ -221,11 +236,12 @@
 
         /* Que hace: utiliza un mejor metodo de representacion al cambiar el tama&ntilde;o de las imagenes en IE. */
         img {
-            -ms-interpolation-mode:bicubic;
+            -ms-interpolation-mode: bicubic;
         }
 
         /* Que hace: una solucion para clientes de correo electronico que se entrometen en enlaces activados. */
-        a[x-apple-data-detectors],  /* iOS */
+        a[x-apple-data-detectors],
+        /* iOS */
         .unstyle-auto-detected-links a,
         .aBn {
             border-bottom: 0 !important;
@@ -245,36 +261,38 @@
 
         /* Que hace: evita que Gmail muestre un boton de descarga en imagenes grandes no vinculadas. */
         .a6S {
-           display: none !important;
-           opacity: 0.01 !important;
-    }
-    /* Si lo anterior no funciona, agregue una clase .g-img a cualquier imagen en cuestion. */
-    img.g-img + div {
-       display: none !important;
-    }
+            display: none !important;
+            opacity: 0.01 !important;
+        }
+
+        /* Si lo anterior no funciona, agregue una clase .g-img a cualquier imagen en cuestion. */
+        img.g-img+div {
+            display: none !important;
+        }
 
         /* Que hace: elimina el canal derecho de la aplicacion Gmail para iOS: https://github.com/TedGoas/Cerberus/issues/89 */
-        /* Cree una de estas consultas de medios para cada tama&ntilde;o de ventana adicional que desee corregir */
+        /* Cree una de estas consultas de medios para cada tama&ntilde;o de ventana adicional que desee corregir */
 
         /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
         @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
-            u ~ div .email-container {
+            u~div .email-container {
                 min-width: 320px !important;
             }
         }
+
         /* iPhone 6, 6S, 7, 8, and X */
         @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
-            u ~ div .email-container {
+            u~div .email-container {
                 min-width: 375px !important;
             }
         }
+
         /* iPhone 6+, 7+, and 8+ */
         @media only screen and (min-device-width: 414px) {
-            u ~ div .email-container {
+            u~div .email-container {
                 min-width: 414px !important;
             }
         }
-
     </style>
 
     <!-- Que hace: hace que las imagenes de fondo en Outlook de 72ppi se procesen con el tama&ntilde;o correcto. -->
@@ -291,7 +309,6 @@
 
     <!-- Mejoras progresivas : BEGIN -->
     <style>
-
         /* Que hace: estilos de desplazamiento para botones */
         .button-td,
         .button-a,
@@ -299,18 +316,19 @@
         .button-a-secondary {
             transition: all 100ms ease-in;
         }
-      .button-td-primary:hover,
-      .button-a-primary:hover {
+
+        .button-td-primary:hover,
+        .button-a-primary:hover {
             background: #525252 !important;
             border-color: #ffffff !important;
             color: #ffffff !important;
-      }
+        }
 
         .button-td-secondary:hover,
         .button-a-secondary:hover {
             background: #bc272d !important;
             border-color: #bc272d !important;
-            color: #FFFFFF!important;
+            color: #FFFFFF !important;
         }
 
         /* Media Queries */
@@ -329,6 +347,7 @@
                 max-width: 100% !important;
                 direction: ltr !important;
             }
+
             /* Y el centro justifica estos. */
             .stack-column-center {
                 text-align: center !important;
@@ -342,6 +361,7 @@
                 margin-right: auto !important;
                 float: none !important;
             }
+
             table.center-on-narrow {
                 display: inline-block !important;
             }
@@ -349,7 +369,7 @@
             /* Que hace: ajusta los estilos en pantallas peque&ntilde;as para mejorar la legibilidad */
             .email-container h1 {
                 font-size: 20px !important;
-                margin-bottom: 10px!important;
+                margin-bottom: 10px !important;
             }
 
             .email-container h1 a {
@@ -362,15 +382,14 @@
 
             .email-container h2 {
                 font-size: 16px !important;
-                font-weight: normal!important;
+                font-weight: normal !important;
             }
 
             .email-container p {
                 font-size: 16px !important;
-                font-weight: normal!important;
+                font-weight: normal !important;
             }
         }
-
     </style>
     <!-- Mejoras progresivas : END -->
 
@@ -393,9 +412,10 @@
     2. Central Tag: para aplicaciones moviles de Gmail e Inbox y versiones web de Gmail, GSuite, Inbox, Yahoo, AOL, Libero, Comcast, freenet, Mail.ru, Orange.fr
     3. mso condicional: para Windows 10 Mail
 -->
+
 <body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #f6f6f6;">
-  <center style="width: 100%; background-color: #f6f6f6;">
-    <!--[if mso | IE]>
+    <center style="width: 100%; background-color: #f6f6f6;">
+        <!--[if mso | IE]>
     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f6f6f6;">
     <tr>
     <td>
@@ -419,119 +439,120 @@
         <!-- Cuerpo del Email : BEGIN -->
         <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="margin: auto; background-color: #ffffff;" class="email-container">
 
-        <!-- Header-->
-          <tr>
-              <td style="vertical-align: middle;">
-                  
-                  <img src="https://sp40restomod.com/img/header-email-sp.jpg" style="margin:0; padding:0; border:none; display:block; width: 100%; height: auto;" border="0" alt="header" />
+            <!-- Header-->
+            <tr>
+                <td style="vertical-align: middle;">
 
-              </td>
-          </tr>
-          <!-- Header end-->
+                    <img src="https://sp40restomod.com/img/header-email.jpg" style="margin:0; padding:0; border:none; display:block; width: 100%; height: auto;" border="0" alt="header" />
 
-          <!-- Texto-->
-          <tr style="background-color: #2c2c2c;">
-              <td style="padding: 10px; vertical-align: middle;">
-                  
-                  <h1 class="fallback-font" style="margin: 0px!important; font-family: 'Montserrat', sans-serif; font-size: 28px; color: #FFFFFF; text-align: center; font-weight: 700;">
-                      <strong>Thanks for your contact</strong>
-                  </h1>
+                </td>
+            </tr>
+            <!-- Header end-->
 
-              </td>
-          </tr>
-          <!-- Texto end-->
+            <!-- Texto-->
+            <tr style="background-color: #2c2c2c;">
+                <td style="padding: 10px; vertical-align: middle;">
 
-          <!-- Texto-->
-          <tr style="background-color: #FFFFFF;">
-              <td style="padding: 40px;">
+                    <h1 class="fallback-font" style="margin: 0px!important; font-family: 'Montserrat', sans-serif; font-size: 28px; color: #FFFFFF; text-align: center; font-weight: 700;">
+                        <strong>Thanks for your contact</strong>
+                    </h1>
 
-                  <h2 class="fallback-font" style="margin: 0 0 5px 0; font-family: 'Montserrat', sans-serif; font-size: 19px; line-height: 29px; color: #575756; text-align: left; font-weight: 700;">
-                      <strong>Hello {name}, how are you?</strong>
-                  </h2>
+                </td>
+            </tr>
+            <!-- Texto end-->
 
-                  <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 18px; line-height: 28px; color: #575756; text-align: left; font-weight: 400;">
-                    We want to thank you for your message. In a short time you will have news.
-                  </p>
-                  <br>
-                  <br>
+            <!-- Texto-->
+            <tr style="background-color: #FFFFFF;">
+                <td style="padding: 40px;">
 
-                  <h3 class="fallback-font" style="margin: 0 0 10px 0; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: center; font-weight: 700;">
-                      <strong>DATA OF YOUR MESSAGE:</strong>
-                  </h3>
+                    <h2 class="fallback-font" style="margin: 0 0 5px 0; font-family: 'Montserrat', sans-serif; font-size: 19px; line-height: 29px; color: #575756; text-align: left; font-weight: 700;">
+                        <strong>Hello {name}, how are you?</strong>
+                    </h2>
 
-                  <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
-                      <strong>Name:</strong> {name}
-                  </p>
+                    <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 18px; line-height: 28px; color: #575756; text-align: left; font-weight: 400;">
+                        We want to thank you for your message. In a short time you will have news.
+                    </p>
+                    <br>
+                    <br>
 
-                  <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
-                      <strong>Email:</strong> {email}
-                  </p>
+                    <h3 class="fallback-font" style="margin: 0 0 10px 0; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: center; font-weight: 700;">
+                        <strong>DATA OF YOUR MESSAGE:</strong>
+                    </h3>
 
-                  <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
-                      <strong>Phone:</strong> {phone}
-                  </p>
+                    <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
+                        <strong>Name:</strong> {name}
+                    </p>
 
-                  <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
-                      <strong>Your message:</strong> {comment}
-                  </p>
+                    <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
+                        <strong>Email:</strong> {email}
+                    </p>
 
-              </td>
-          </tr>
-          <!-- Texto end-->
+                    <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
+                        <strong>Phone:</strong> {phone}
+                    </p>
 
-          <!-- Boton : BEGIN -->
-          <tr style="background-color: #2c2c2c;">
-              <td style="background-color: #2c2c2c; text-align: center; padding: 40px;">
+                    <p class="fallback-font" style="margin: 0 0 10px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #575756; text-align: left; font-weight: 400;">
+                        <strong>Your message:</strong> {comment}
+                    </p>
 
-                <p class="fallback-font" style="margin: 0 0 10px; margin-bottom: 20px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #FFFFFF; text-align: center; font-weight: 400;">
-                  <strong>Continue browsing our website</strong>
-                </p>
-                  <!-- Button : BEGIN -->
-                  <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: auto;">
-                      <tr>
-                          <td class="button-td button-td-primary" style="border-radius: 4px; background: #FFFFFF;">
-                              <a class="fallback-font button-a button-a-primary" target="_blank" rel="noopener" href="{base}" style="background: #FFFFFF; border: 1px solid #FFFFFF; font-family: 'Montserrat', sans-serif; font-size: 18px; line-height: 28px; font-weight: 700; text-decoration: none; padding: 10px 20px; color: #2c2c2c; display: block; border-radius: 4px;">ACCESS
-                              </a>
-                          </td>
-                      </tr>
-                  </table>
-                  <!-- Button : END -->
-              </td>
-          </tr>
-          <!-- Boton : END -->
+                </td>
+            </tr>
+            <!-- Texto end-->
 
-          <!-- Footer : BEGIN -->
-          <tr align="center" style="background-color: #FFFFFF;">
-              <td align="center"  style="background-color: #FFFFFF;padding: 10px;">
+            <!-- Boton : BEGIN -->
+            <tr style="background-color: #2c2c2c;">
+                <td style="background-color: #2c2c2c; text-align: center; padding: 40px;">
 
-                <a target="_blank" rel="noopener noreferrer" href="{facebook}">
-                  <img src="https://sp40restomod.com/img/facebook.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="facebook" />
-                </a>
+                    <p class="fallback-font" style="margin: 0 0 10px; margin-bottom: 20px; font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 26px; color: #FFFFFF; text-align: center; font-weight: 400;">
+                        <strong>Continue browsing our website</strong>
+                    </p>
+                    <!-- Button : BEGIN -->
+                    <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: auto;">
+                        <tr>
+                            <td class="button-td button-td-primary" style="border-radius: 4px; background: #FFFFFF;">
+                                <a class="fallback-font button-a button-a-primary" target="_blank" rel="noopener" href="{base}" style="background: #FFFFFF; border: 1px solid #FFFFFF; font-family: 'Montserrat', sans-serif; font-size: 18px; line-height: 28px; font-weight: 700; text-decoration: none; padding: 10px 20px; color: #2c2c2c; display: block; border-radius: 4px;">ACCESS
+                                </a>
+                            </td>
+                        </tr>
+                    </table>
+                    <!-- Button : END -->
+                </td>
+            </tr>
+            <!-- Boton : END -->
 
-                <a target="_blank" rel="noopener noreferrer" href="{instagram}">
-                  <img src="https://sp40restomod.com/img/instagram.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="instagram" />
-                </a>
+            <!-- Footer : BEGIN -->
+            <tr align="center" style="background-color: #FFFFFF;">
+                <td align="center" style="background-color: #FFFFFF;padding: 10px;">
 
-                <a target="_blank" rel="noopener noreferrer" href="{linkedin}">
-                  <img src="https://sp40restomod.com/img/linkedin.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="linkedin" />
-                </a>
+                    <a target="_blank" rel="noopener noreferrer" href="{facebook}">
+                        <img src="https://sp40restomod.com/img/facebook.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="facebook" />
+                    </a>
 
-                <a target="_blank" rel="noopener noreferrer" href="{youtube}">
-                  <img src="https://sp40restomod.com/img/youtube.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="youtube" />
-                </a>
+                    <a target="_blank" rel="noopener noreferrer" href="{instagram}">
+                        <img src="https://sp40restomod.com/img/instagram.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="instagram" />
+                    </a>
 
-              </td>
-          </tr>
-          <!-- Footer : END -->
+                    <a target="_blank" rel="noopener noreferrer" href="{linkedin}">
+                        <img src="https://sp40restomod.com/img/linkedin.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="linkedin" />
+                    </a>
+
+                    <a target="_blank" rel="noopener noreferrer" href="{youtube}">
+                        <img src="https://sp40restomod.com/img/youtube.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="youtube" />
+                    </a>
+
+                </td>
+            </tr>
+            <!-- Footer : END -->
 
         </table>
         <!-- Cuerpo del Email : END -->
 
-  <!--[if mso | IE]>
+        <!--[if mso | IE]>
   </td>
   </tr>
   </table>
   <![endif]-->
-  </center>
+    </center>
 </body>
+
 </html>
