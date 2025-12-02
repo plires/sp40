@@ -118,15 +118,17 @@
           <img class="img-fluid logo" src="./img/presentation-logo.webp" alt="logo concept sp40">
 
           <div>
-            <h3>We love classic cars.</h3>
+            <h3>About us</h3>
             <p>
-              Everything about them, the curves, the design, the feeling of riding history, but many times the sweet & souer sensation invades all these beautiful emotions when clogged carburators, worn contact breaker points, spark plug stucks or simply fatigued spare parts not working frustrates the dreamed road trip or ride in our classic car. So we created the SP40 Restomod, a unique car that combines the best of both worlds. Modern technology and the elegance of a classic.
+              In an era of autonomous and digitalized cars, SP40 Restomod LLC was founded in 2023 with a clear purpose: to preserve the soul of analog, hand-crafted machines. Restomods allow the timeless beauty of classic design to coexist with modern performance and reliability. While purists may prefer untouched restorations, we honor history by creating something new—without compromising its legacy.
             </p>
-
-            <h4>How did we do this?</h4>
             <p>
-              Inspired by our award winning 1934 Ford 40 Special Speedster Boattail we designed a powerful, attractive and functional car. We took the lines and the design of the original model and developed it together with the best technologies in motoration, electronics, chassis and supreme body construction
+              SP40 Restomod specializes in exclusive restomod automobiles, merging exceptional craftsmanship with contemporary engineering. Our mission is to deliver vehicles that blend elegance, emotion, and precision for a driving experience rooted in pure pleasure. Each car is a bespoke piece, crafted for collectors who value rarity, artistry, and authenticity.</p>
+            <p>
+              Design and innovation define SP40’s identity. Every component reflects a fusion of technical mastery and artistic intent, shaping a new aesthetic language for modern enthusiasts. Inspired by the belief that an automobile can be both a machine and a work of art, we create vehicles that are timeless and unmistakably unique.
             </p>
+            <p class="mb-0">
+              The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.</p>
           </div>
 
           <div class="barra first">
