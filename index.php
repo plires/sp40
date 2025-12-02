@@ -454,27 +454,26 @@
           <h2 class="arimo">history</h2>
 
           <p>
-            The SP40 is created by Iconic Auto Sports, a low volume car manufacturer company, founded by Francisco Orden and Arturo Arrebillaga. Both are passionate about cars and wanted to create something new, a place where cars could be restored but mostly where people could find their dream and unique iconic car. Combining Arturo´s Skills in industrial engineering and Francisco´s marketing ideas, they won three Autoclasica´s awards:
+            The SP40 is created by Iconic Auto Sports, a low-volume car manufacturer founded by Francisco Orden and Arturo Arrebillaga. Both are passionate about cars and set out to create something new— a place where people could find their dream, truly unique iconic car. By combining Arturo’s industrial engineering skills, Francisco’s classic car expertise, and a dedicated team of engineers, designers, metal-sheet artisans, and specialized mechanics, they earned three Autoclásica awards:
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</strong><br>
-            1931 Mercedes Benz SSK Count Trossi Evocation
+            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2016</strong><br>
+            1931 Mercedes-Benz SSK Count Trossi Evocation
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</strong><br>
+            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2017</strong><br>
             1952 Alfa Romeo DV C52 Fianchi Stretti Evocation
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</strong><br>
+            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2018</strong><br>
             1934 Ford 40 Special Speedster Boattail Evocation
           </p>
 
           <p>
-            Winning this award with the Ford 40 Special Speedster Boattail, urged the desire to create their own Ford 40 Speedster Restomod.
-            In order to build this car, they had to design and fabricate each individual part. So they started the journey by combining a classy American muscle with European design.
+            Winning the award with the 1934 Ford 40 Special Speedster Boattail sparked the desire to create their own SP40 Restomod Speedster. To build this car, every single component had to be designed and fabricated individually. This marked the beginning of their journey—going back to the roots by blending classic American muscle with European design elegance.
           </p>
 
           <p>
@@ -484,7 +483,7 @@
         </div>
 
         <div class="col-lg-6 img">
-          <img src="./img/history-1.jpg" class="img-fluid" alt="history 1 sp40">
+          <img src="./img/history-1.webp" class="img-fluid" alt="history 1 sp40">
         </div>
 
       </div>
@@ -492,23 +491,24 @@
       <div class="row">
 
         <div class="col-lg-6 img">
-          <img src="./img/history-2.jpg" class="img-fluid" alt="history 2 sp40">
+          <img src="./img/history-2.webp" class="img-fluid" alt="history 2 sp40">
         </div>
 
         <div class="col-lg-5 data">
           <h2 class="arimo">about us</h2>
-
           <p>
-            Iconic Auto Sports is a classic car evocation custom made company, that specializes in the body building and craftsmanship of recreations of the most famous and unique vehicles in the world. It also restores original cars and has its own and unique racing, classic and vintage models. In its production records, it detonates over 100 cars built through the last decades, many of them for the top classic car collectors in South America and abroad.
+            In an era of autonomous and digitalized cars, SP40 Restomod LLC was founded in 2023 with a clear purpose: to preserve the soul of analog, hand-crafted machines. Restomods allow the timeless beauty of classic design to coexist with modern performance and reliability. While purists may prefer untouched restorations, we honor history by creating something new—without compromising its legacy.
+          </p>
+          <p>
+            SP40 Restomod specializes in exclusive restomod automobiles, merging exceptional craftsmanship with contemporary engineering. Our mission is to deliver vehicles that blend elegance, emotion, and precision for a driving experience rooted in pure pleasure. Each car is a bespoke piece, crafted for collectors who value rarity, artistry, and authenticity.
+          </p>
+          <p>
+            Design and innovation define SP40’s identity. Every component reflects a fusion of technical mastery and artistic intent, shaping a new aesthetic language for modern enthusiasts. Inspired by the belief that an automobile can be both a machine and a work of art, we create vehicles that are timeless and unmistakably unique.
+          </p>
+          <p>
+            The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.
           </p>
 
-          <p>
-            Iconic Auto Sports cars have been presented in some of the finest international auction houses with excellent estimates and selling results, as well as being awarded by specialized classic car juries in renowned exhibitions, the best prize for construction quality and supreme bodybuilding. But it wasn´t until the year 2016 that it was formally registered under the name of OHA Automobili and in 2020 changed its name to Iconic Auto Sports.
-          </p>
-
-          <p>
-            The firm is currently settles in its new state of the art car boutique factory in San isidro, Buenos Aires, Argentina
-          </p>
 
         </div>
 
