@@ -831,6 +831,10 @@
   /* Slide Home end */
 
   /* Features Desktop */
+  .features_desktop .logoSp40Speed {
+    width: 300px;
+  }
+
   .features_desktop .img {
     height: 600px;
   }
