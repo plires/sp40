@@ -44,7 +44,7 @@ if (isset($_GET['comments'])) {
 
 			<div class="modal-header">
 				<img class="img-fluid logo_formulario" src="./img/logo-formulario.png" alt="logo sp40 formulario">
-				<h5 class="modal-title" id="contactModalLabel">JOIN THE WAITING LIST!</h5>
+				<h5 class="modal-title" id="contactModalLabel">CONTACT</h5>
 				<i data-bs-dismiss="modal" aria-label="Close" class="btn-close fa fa-times transition"></i>
 			</div>
 

@@ -562,7 +562,7 @@
           <button
             data-bs-toggle="modal"
             data-bs-target="#contactModal"
-            class="btn btn-primary arimo transition">JOIN THE WAITING LIST
+            class="btn btn-primary arimo transition">CONTACT
           </button>
         </div>
 
