@@ -432,7 +432,7 @@
 
         <div class="col-md-5 offset-md-1 data">
           <img src="./img/galeria-izq-a.jpg" class="img-fluid" alt="gallery left a sp40">
-          <p>Inspired by American muscle and European design.</p>
+          <p>Exclusively crafted. Timeless design. Rebel spirit</p>
           <img src="./img/galeria-izq-b.jpg" class="img-fluid" alt="gallery left b sp40">
         </div>
 
