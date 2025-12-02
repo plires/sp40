@@ -115,7 +115,7 @@
       <div class="row">
 
         <div class="col-lg-5 offset-lg-1 data">
-          <img class="img-fluid logo" src="./img/presentation-logo.jpg" alt="logo concept sp40">
+          <img class="img-fluid logo" src="./img/presentation-logo.webp" alt="logo concept sp40">
 
           <div>
             <h3>We love classic cars.</h3>

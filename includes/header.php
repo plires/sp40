@@ -3,16 +3,16 @@
   <i id="hamburger" class="fas fa-bars transition"></i>
 
   <a class="content_logo transition" href="./">
-    <img class="logo transition" src="./img/logo-small-sp40.png" alt="logo small sp40">
+    <img class="logo transition" src="./img/logo-small-sp40.webp" alt="logo small sp40">
   </a>
 
   <div class="menu_rrss">
-    <a 
-      href="#" 
-      class="transition mail" 
-      data-bs-toggle="modal" 
+    <a
+      href="#"
+      class="transition mail"
+      data-bs-toggle="modal"
       data-bs-target="#contactModal">
-        <i class="transition fa-regular fa-envelope"></i>
+      <i class="transition fa-regular fa-envelope"></i>
     </a>
   </div>
 
@@ -40,12 +40,12 @@
           <a class="transition" href="<?= RRSS_YOUTUBE ?>" target="_blank" rel="noopener noreferrer">
             <i class="transition fa-brands fa-youtube"></i>
           </a>
-          <a 
-            class="transition" 
-            href="#" 
-            data-bs-toggle="modal" 
+          <a
+            class="transition"
+            href="#"
+            data-bs-toggle="modal"
             data-bs-target="#contactModal">
-              <i class="transition fa-regular fa-envelope"></i>
+            <i class="transition fa-regular fa-envelope"></i>
           </a>
         </div>
       </li>
