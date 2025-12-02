@@ -528,19 +528,19 @@
             <div class="col-md-4 content_team">
               <img src="./img/team-1.jpg" class="img-fluid" alt="team 1 sp40">
               <h3 class="arimo">pedro<br>campo</h3>
-              <p>Automotive designer and specialist <br>in competition aerodynamics.</p>
+              <p>Automotive designer and specialist <br>in competition aerodynamics</p>
             </div>
 
             <div class="col-md-4 content_team">
               <img src="./img/team-2.jpg" class="img-fluid" alt="team 2 sp40">
               <h3 class="arimo">francisco<br>orden</h3>
-              <p>Founder - Iconic Auto Sports</p>
+              <p>Co-founder - Iconic Auto Sports & SP40 Restomod</p>
             </div>
 
             <div class="col-md-4 content_team">
               <img src="./img/team-3.jpg" class="img-fluid" alt="team 3 sp40">
               <h3 class="arimo">Arturo<br>Arrebillaga</h3>
-              <p>Founder - Iconic Auto Sports</p>
+              <p>Co-founder - Iconic Auto Sports & SP40 Restomod</p>
             </div>
 
           </div>
