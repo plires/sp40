@@ -601,6 +601,10 @@
   /* Features Mobile end */
 
   /* Features Desktop */
+  .features_desktop .logoSp40Speed {
+    width: 150px;
+  }
+
   .features_desktop {
     display: inline-block;
   }
@@ -615,7 +619,7 @@
 
   .features_desktop .img {
     position: relative;
-    background: url("../img/features.jpg");
+    background: url("../img/features.webp");
     background-position: 50% 50%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -697,38 +701,43 @@
   }
 
   .features_desktop .btn_engine {
-    top: calc(27% - 12px);
-    left: calc(45% - 12px);
+    top: 38%;
+    left: 30%;
   }
 
   .features_desktop .btn_transmision {
-    top: calc(67% - 12px);
-    left: calc(28% - 12px);
+    top: 57%;
+    left: 27%;
   }
 
   .features_desktop .btn_suspension {
-    top: calc(42% - 12px);
-    left: calc(15% - 12px);
+    top: 48%;
+    left: 9%;
   }
 
   .features_desktop .btn_brakes {
-    top: calc(63% - 12px);
-    left: calc(13% - 12px);
+    top: 64%;
+    left: 12%;
   }
 
   .features_desktop .btn_exhaust {
-    top: calc(65% - 12px);
-    left: calc(59% - 12px);
+    top: 69%;
+    left: 66%;
   }
 
   .features_desktop .btn_wheels {
-    top: calc(65% - 12px);
-    left: calc(75% - 12px);
+    top: 63%;
+    left: 76.5%;
   }
 
   .features_desktop .btn_body {
-    top: calc(36% - 12px);
-    left: calc(76% - 12px);
+    top: 37%;
+    left: 41%;
+  }
+
+  .features_desktop .btn_interior {
+    top: 42%;
+    left: 56%;
   }
   /* Features Desktop end */
 
@@ -1018,38 +1027,43 @@
   }
 
   .features_desktop .btn_engine {
-    top: calc(27% - 20px);
-    left: calc(45% - 20px);
+    top: 38%;
+    left: 21%;
   }
 
   .features_desktop .btn_transmision {
-    top: calc(67% - 20px);
-    left: calc(28% - 20px);
+    top: 57%;
+    left: 24%;
   }
 
   .features_desktop .btn_suspension {
-    top: calc(42% - 20px);
-    left: calc(15% - 20px);
+    top: 50%;
+    left: 4%;
   }
 
   .features_desktop .btn_brakes {
-    top: calc(63% - 20px);
-    left: calc(13% - 20px);
+    top: 64%;
+    left: 7%;
   }
 
   .features_desktop .btn_exhaust {
-    top: calc(65% - 20px);
-    left: calc(59% - 20px);
+    top: 70%;
+    left: 69%;
   }
 
   .features_desktop .btn_wheels {
-    top: calc(65% - 20px);
-    left: calc(75% - 20px);
+    top: 62%;
+    left: 81%;
   }
 
   .features_desktop .btn_body {
-    top: calc(36% - 20px);
-    left: calc(76% - 20px);
+    top: 37%;
+    left: 35%;
+  }
+
+  .features_desktop .btn_interior {
+    top: 39%;
+    left: 56%;
   }
   /* Features Desktop end */
 }

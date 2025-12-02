@@ -178,7 +178,7 @@
                 <div class="content">
                   <h3 class="arimo">engine</h3>
                   <p class="arimo description">
-                    Ford Coyote V8 Gen3 (aluminum) 5.0L Engine
+                    Coyote V8 - 5.0L Engine
                   </p>
                   <div class="numbers">
                     <p class="number_a">+460<span>horsepower</span></p>
@@ -190,11 +190,11 @@
 
               <!-- Transmision -->
               <div class="carousel-item">
-                <img src="./img/transmision-featured.jpg" class="d-block w-100" alt="Transmission sp40">
+                <img src="./img/transmision-featured.webp" class="d-block w-100" alt="Transmission sp40">
                 <div class="content">
                   <h3 class="arimo">Transmission</h3>
                   <p class="arimo description">
-                    Tremec TKO 500/600
+                    Tremec 5 speed manual gearbox
                   </p>
                 </div>
               </div>
@@ -206,7 +206,7 @@
                 <div class="content">
                   <h3 class="arimo">suspension</h3>
                   <p class="arimo description">
-                    Independent rear, traction-lok differential and front independent
+                    Independent front and rear, limited slip differential
                   </p>
                 </div>
               </div>
@@ -218,8 +218,7 @@
                 <div class="content">
                   <h3 class="arimo">brakes</h3>
                   <p class="arimo description">
-                    Tilton pedals <br>
-                    Mustang GT350R brakes. Brembo 6 piston aluminum fixed front calipers. Front rotors 15.5” cross-drilled with directional vanes. Brembo 4 piston aluminum rear calipers. Rear rotors are 14.9” cross-drilled
+                    Brembo Brakes: front 6 piston, rear 4 piston
                   </p>
                 </div>
               </div>
@@ -229,9 +228,9 @@
               <div class="carousel-item">
                 <img src="./img/exhaust-featured.jpg" class="d-block w-100" alt="exhaust sp40">
                 <div class="content">
-                  <h3 class="arimo">EXHAUST</h3>
+                  <h3 class="arimo">EXHAUST SYSTEM</h3>
                   <p class="arimo description">
-                    Full stainless steel long tube headers, mufflers and pipes
+                    Full stainless steel headers, mufflers and pipes
                   </p>
                 </div>
               </div>
@@ -243,7 +242,7 @@
                 <div class="content">
                   <h3 class="arimo">wheels</h3>
                   <p class="arimo description">
-                    Front 235/45/20 - Rear 275/35/20
+                    Michelin Pilot Sport Front 235/45/20 - Rear 275/35/20
                   </p>
                 </div>
               </div>
@@ -260,6 +259,18 @@
                 </div>
               </div>
               <!-- Body end -->
+
+              <!-- Interior -->
+              <div class="carousel-item">
+                <img src="./img/interior-featured.jpg" class="d-block w-100" alt="interior sp40">
+                <div class="content">
+                  <h3 class="arimo">interior</h3>
+                  <p class="arimo description">
+                    Genuine leather upholstery selection and customized dasboards
+                  </p>
+                </div>
+              </div>
+              <!-- Interior end -->
 
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselConceptControls" data-bs-slide="prev">
@@ -281,7 +292,9 @@
       <div class="row">
         <div class="col-md-12 p-0 img">
 
-          <h2 class="arimo">concept</h2>
+          <div class="text-center mb-3 mt-3">
+            <img class="img-fluid logoSp40Speed" src="./img/sp40-speed.webp" alt="logo sp40 + speed">
+          </div>
           <p class="subtitulo">Click <img src="./img/btn-more.png" class="d-inline icon" alt="button more samll sp40">buttons to see details</p>
 
           <!-- Engine -->
@@ -293,7 +306,7 @@
               <div class="content">
                 <h3 class="arimo">engine</h3>
                 <p>
-                  Ford Coyote V8 - Gen3 (aluminum) - 5.0L Engine
+                  Coyote V8 - 5.0L Engine
                 </p>
               </div>
             </div>
@@ -305,11 +318,11 @@
 
           <div id="transmision-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/transmision-featured.jpg" alt="transmision featured desktop">
+              <img class="img_featured" src="./img/transmision-featured.webp" alt="transmision featured desktop">
               <div class="content">
                 <h3 class="arimo">transmision</h3>
                 <p>
-                  Tremec TKO 500/600
+                  Tremec 5 speed manual gearbox
                 </p>
               </div>
             </div>
@@ -325,7 +338,7 @@
               <div class="content">
                 <h3 class="arimo">suspension</h3>
                 <p>
-                  Independent rear, traction-lok differential and front independent
+                  Independent front and rear, limited slip differential
                 </p>
               </div>
             </div>
@@ -341,7 +354,7 @@
               <div class="content">
                 <h3 class="arimo">brakes</h3>
                 <p>
-                  Tilton pedals - Mustang GT350R brakes
+                  Brembo Brakes: front 6 piston, rear 4 piston
                 </p>
               </div>
             </div>
@@ -355,9 +368,9 @@
             <div class="pop-comp-content content_card">
               <img class="img_featured" src="./img/exhaust-featured.jpg" alt="exhaust featured desktop">
               <div class="content">
-                <h3 class="arimo">exhaust</h3>
+                <h3 class="arimo">exhaust SYSTEM </h3>
                 <p>
-                  Full stainless steel long tube headers, mufflers and pipes
+                  Full stainless steel headers, mufflers and pipes
                 </p>
               </div>
             </div>
@@ -373,7 +386,7 @@
               <div class="content">
                 <h3 class="arimo">wheels</h3>
                 <p>
-                  Front 235/45/20 - Rear 275/35/20
+                  Michelin Pilot Sport Front 235/45/20 - Rear 275/35/20
                 </p>
               </div>
             </div>
@@ -382,7 +395,6 @@
 
           <!-- Body -->
           <div data-popover-target="#body-popover-target" class="popover-ele btn_features btn_body"></div>
-
           <div id="body-popover-target">
             <div class="pop-comp-content content_card">
               <img class="img_featured" src="./img/body-featured.jpg" alt="body featured desktop">
@@ -395,6 +407,21 @@
             </div>
           </div>
           <!-- Body end -->
+
+          <!-- Interior -->
+          <div data-popover-target="#interior-popover-target" class="popover-ele btn_features btn_interior"></div>
+          <div id="interior-popover-target">
+            <div class="pop-comp-content content_card">
+              <img class="img_featured" src="./img/interior-featured.jpg" alt="interior featured desktop">
+              <div class="content">
+                <h3 class="arimo">interior</h3>
+                <p>
+                  Genuine leather upholstery selection and customized dasboards
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Interior end -->
 
         </div>
       </div>
