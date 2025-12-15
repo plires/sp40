@@ -156,7 +156,7 @@
         </div>
 
         <div class="col-lg-6 img">
-          <img src="./img/presentation.jpg" class="img-fluid" alt="presentation sp40">
+          <img src="./img/presentation2.jpg" class="img-fluid" alt="presentation sp40">
         </div>
 
       </div>
@@ -172,7 +172,7 @@
 
               <!-- Engine -->
               <div class="carousel-item active">
-                <img src="./img/engine-featured.jpg" class="d-block w-100" alt="engine sp40">
+                <img src="./img/features/engine-features.jpg" class="d-block w-100" alt="engine sp40">
                 <div class="content">
                   <h3 class="arimo">engine</h3>
                   <p class="arimo description">
@@ -188,7 +188,7 @@
 
               <!-- Transmision -->
               <div class="carousel-item">
-                <img src="./img/transmision-featured.webp" class="d-block w-100" alt="Transmission sp40">
+                <img src="./img/features/transmision-features.webp" class="d-block w-100" alt="Transmission sp40">
                 <div class="content">
                   <h3 class="arimo">Transmission</h3>
                   <p class="arimo description">
@@ -200,7 +200,7 @@
 
               <!-- Suspension -->
               <div class="carousel-item">
-                <img src="./img/suspension-featured.jpg" class="d-block w-100" alt="suspension sp40">
+                <img src="./img/features/suspension-features.jpg" class="d-block w-100" alt="suspension sp40">
                 <div class="content">
                   <h3 class="arimo">suspension</h3>
                   <p class="arimo description">
@@ -212,7 +212,7 @@
 
               <!-- Brakes -->
               <div class="carousel-item">
-                <img src="./img/brakes-featured.jpg" class="d-block w-100" alt="brakes sp40">
+                <img src="./img/features/brakes-features.jpg" class="d-block w-100" alt="brakes sp40">
                 <div class="content">
                   <h3 class="arimo">brakes</h3>
                   <p class="arimo description">
@@ -224,7 +224,7 @@
 
               <!-- Exhaust -->
               <div class="carousel-item">
-                <img src="./img/exhaust-featured.jpg" class="d-block w-100" alt="exhaust sp40">
+                <img src="./img/features/exhaust-features.jpg" class="d-block w-100" alt="exhaust sp40">
                 <div class="content">
                   <h3 class="arimo">EXHAUST SYSTEM</h3>
                   <p class="arimo description">
@@ -236,7 +236,7 @@
 
               <!-- Wheels -->
               <div class="carousel-item">
-                <img src="./img/wheels-featured.jpg" class="d-block w-100" alt="wheels sp40">
+                <img src="./img/features/wheels-features.jpg" class="d-block w-100" alt="wheels sp40">
                 <div class="content">
                   <h3 class="arimo">wheels</h3>
                   <p class="arimo description">
@@ -248,7 +248,7 @@
 
               <!-- Body -->
               <div class="carousel-item">
-                <img src="./img/body-featured.jpg" class="d-block w-100" alt="body sp40">
+                <img src="./img/features/body-features.jpg" class="d-block w-100" alt="body sp40">
                 <div class="content">
                   <h3 class="arimo">body</h3>
                   <p class="arimo description">
@@ -260,7 +260,7 @@
 
               <!-- Interior -->
               <div class="carousel-item">
-                <img src="./img/interior-featured.jpg" class="d-block w-100" alt="interior sp40">
+                <img src="./img/features/interior-features.jpg" class="d-block w-100" alt="interior sp40">
                 <div class="content">
                   <h3 class="arimo">interior</h3>
                   <p class="arimo description">
@@ -290,17 +290,17 @@
       <div class="row">
         <div class="col-md-12 p-0 img">
 
-          <div class="text-center mb-3 mt-3">
-            <img class="img-fluid logoSp40Speed" src="./img/sp40-speed.webp" alt="logo sp40 + speed">
+          <div class="text-center franja pb-3 pt-3 mb-3">
+            <img class="img-fluid logoSp40Speed" src="./img/sp40-speed.png" alt="logo sp40 + speed">
           </div>
-          <p class="subtitulo">Click <img src="./img/btn-more.png" class="d-inline icon" alt="button more samll sp40">buttons to see details</p>
+          <p class="subtitulo">Click <img src="./img/features/btn-more.png" class="d-inline icon" alt="button more samll sp40">buttons to see details</p>
 
           <!-- Engine -->
           <div data-popover-target="#engine-popover-target" class="popover-ele btn_features btn_engine"></div>
 
           <div id="engine-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/engine-featured.jpg" alt="engine featured desktop">
+              <img class="img_featured" src="./img/features/engine-features.jpg" alt="engine featured desktop">
               <div class="content">
                 <h3 class="arimo">engine</h3>
                 <p>
@@ -316,7 +316,7 @@
 
           <div id="transmision-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/transmision-featured.webp" alt="transmision featured desktop">
+              <img class="img_featured" src="./img/features/transmision-features.webp" alt="transmision featured desktop">
               <div class="content">
                 <h3 class="arimo">transmision</h3>
                 <p>
@@ -332,7 +332,7 @@
 
           <div id="suspension-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/suspension-featured.jpg" alt="suspension featured desktop">
+              <img class="img_featured" src="./img/features/suspension-features.jpg" alt="suspension featured desktop">
               <div class="content">
                 <h3 class="arimo">suspension</h3>
                 <p>
@@ -348,7 +348,7 @@
 
           <div id="brakes-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/brakes-featured.jpg" alt="brakes featured desktop">
+              <img class="img_featured" src="./img/features/brakes-features.jpg" alt="brakes featured desktop">
               <div class="content">
                 <h3 class="arimo">brakes</h3>
                 <p>
@@ -364,7 +364,7 @@
 
           <div id="exhaust-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/exhaust-featured.jpg" alt="exhaust featured desktop">
+              <img class="img_featured" src="./img/features/exhaust-features.jpg" alt="exhaust featured desktop">
               <div class="content">
                 <h3 class="arimo">exhaust SYSTEM </h3>
                 <p>
@@ -380,7 +380,7 @@
 
           <div id="wheels-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/wheels-featured.jpg" alt="wheels featured desktop">
+              <img class="img_featured" src="./img/features/wheels-features.jpg" alt="wheels featured desktop">
               <div class="content">
                 <h3 class="arimo">wheels</h3>
                 <p>
@@ -395,7 +395,7 @@
           <div data-popover-target="#body-popover-target" class="popover-ele btn_features btn_body"></div>
           <div id="body-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/body-featured.jpg" alt="body featured desktop">
+              <img class="img_featured" src="./img/features/body-features.jpg" alt="body featured desktop">
               <div class="content">
                 <h3 class="arimo">body</h3>
                 <p>
@@ -410,7 +410,7 @@
           <div data-popover-target="#interior-popover-target" class="popover-ele btn_features btn_interior"></div>
           <div id="interior-popover-target">
             <div class="pop-comp-content content_card">
-              <img class="img_featured" src="./img/interior-featured.jpg" alt="interior featured desktop">
+              <img class="img_featured" src="./img/features/interior-features.jpg" alt="interior featured desktop">
               <div class="content">
                 <h3 class="arimo">interior</h3>
                 <p>
@@ -431,24 +431,24 @@
       <div class="row">
 
         <div class="col-md-5 offset-md-1 data">
-          <img src="./img/galeria-izq-a.jpg" class="img-fluid" alt="gallery left a sp40">
+          <img src="./img/gallery/galeria-izq-a.jpg" class="img-fluid" alt="gallery left a sp40">
           <p>Exclusively crafted. Timeless design. Rebel spirit</p>
-          <img src="./img/galeria-izq-b.jpg" class="img-fluid" alt="gallery left b sp40">
+          <img src="./img/gallery/galeria-izq-b2.jpg" class="img-fluid" alt="gallery left b sp40">
         </div>
 
         <div class="col-md-5 img">
-          <img src="./img/galeria-der.png" class="img-fluid" alt="gallery right sp40">
+          <img src="./img/gallery/galeria-der.png" class="img-fluid" alt="gallery right sp40">
         </div>
 
       </div>
     </section>
     <!-- Gallery end -->
 
-    <!-- About Us -->
-    <section data-aos="fade-up" id="about" class="container-fluid about">
+    <!-- History -->
+    <section data-aos="fade-up" class="container-fluid about history">
       <div class="row">
 
-        <div class="col-lg-5 offset-lg-1 data">
+        <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2 data">
           <h2 class="arimo">history</h2>
 
           <p>
@@ -456,17 +456,17 @@
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2016</strong><br>
+            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</strong><br>
             1931 Mercedes-Benz SSK Count Trossi Evocation
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2017</strong><br>
+            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</strong><br>
             1952 Alfa Romeo DV C52 Fianchi Stretti Evocation
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders – Autoclásica 2018</strong><br>
+            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</strong><br>
             1934 Ford 40 Special Speedster Boattail Evocation
           </p>
 
@@ -478,39 +478,79 @@
             To learn more about the original 1934 Ford Model 40 Special Speedster Boattail <a class="transition" href="https://www.motortrend.com/vehicle-genres/12q3-1934-ford-model-40-special-speedster/" rel="noopener" target="_blank">CLICK HERE</a>
           </p>
 
-        </div>
+          <div id="carouselHistoryCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="./img/history/slide-history-1.webp" class="d-block w-100" alt="slide 1 history sp40">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</h5>
+                  <p>1931 Mercedes-Benz SSK Count Trossi Evocation</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="./img/history/slide-history-2.webp" class="d-block w-100" alt="slide 2 history sp40">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</h5>
+                  <p>1952 Alfa Romeo DV C52 Fianchi Stretti Evocation </p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="./img/history/slide-history-3.webp" class="d-block w-100" alt="slide 3 history sp40">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</h5>
+                  <p>1934 Ford 40 Special Speedster Boattail Evocation.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
 
-        <div class="col-lg-6 img">
-          <img src="./img/history-1.webp" class="img-fluid" alt="history 1 sp40">
         </div>
 
       </div>
 
-      <div class="row">
+    </section>
+    <!-- History end -->
 
-        <div class="col-lg-6 img">
-          <img src="./img/history-2.webp" class="img-fluid" alt="history 2 sp40">
+    <!-- About Us -->
+    <section id="about" class="container-fluid about">
+
+      <div data-aos="fade-up" id="about-second-col" class="row">
+
+        <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+
+          <div class="data">
+            <h2 class="arimo">about us</h2>
+            <p>
+              In an era of autonomous and digitalized cars, SP40 Restomod LLC was founded in 2023 with a clear purpose: to preserve the soul of analog, hand-crafted machines. Restomods allow the timeless beauty of classic design to coexist with modern performance and reliability. While purists may prefer untouched restorations, we honor history by creating something new—without compromising its legacy.
+            </p>
+            <p>
+              SP40 Restomod specializes in exclusive restomod automobiles, merging exceptional craftsmanship with contemporary engineering. Our mission is to deliver vehicles that blend elegance, emotion, and precision for a driving experience rooted in pure pleasure. Each car is a bespoke piece, crafted for collectors who value rarity, artistry, and authenticity.
+            </p>
+            <p>
+              Design and innovation define SP40’s identity. Every component reflects a fusion of technical mastery and artistic intent, shaping a new aesthetic language for modern enthusiasts. Inspired by the belief that an automobile can be both a machine and a work of art, we create vehicles that are timeless and unmistakably unique.
+            </p>
+            <p>
+              The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.
+            </p>
+
+            <img src="./img/about.webp" class="img-fluid" alt="about us sp40">
+
+          </div>
+
         </div>
-
-        <div class="col-lg-5 data">
-          <h2 class="arimo">about us</h2>
-          <p>
-            In an era of autonomous and digitalized cars, SP40 Restomod LLC was founded in 2023 with a clear purpose: to preserve the soul of analog, hand-crafted machines. Restomods allow the timeless beauty of classic design to coexist with modern performance and reliability. While purists may prefer untouched restorations, we honor history by creating something new—without compromising its legacy.
-          </p>
-          <p>
-            SP40 Restomod specializes in exclusive restomod automobiles, merging exceptional craftsmanship with contemporary engineering. Our mission is to deliver vehicles that blend elegance, emotion, and precision for a driving experience rooted in pure pleasure. Each car is a bespoke piece, crafted for collectors who value rarity, artistry, and authenticity.
-          </p>
-          <p>
-            Design and innovation define SP40’s identity. Every component reflects a fusion of technical mastery and artistic intent, shaping a new aesthetic language for modern enthusiasts. Inspired by the belief that an automobile can be both a machine and a work of art, we create vehicles that are timeless and unmistakably unique.
-          </p>
-          <p>
-            The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.
-          </p>
-
-
-        </div>
-
-      </div>
     </section>
     <!-- About Us end -->
 
@@ -526,19 +566,19 @@
           <div class="row">
 
             <div class="col-md-4 content_team">
-              <img src="./img/team-1.jpg" class="img-fluid" alt="team 1 sp40">
+              <img src="./img/team/team-1.jpg" class="img-fluid" alt="team 1 sp40">
               <h3 class="arimo">pedro<br>campo</h3>
               <p>Automotive designer and specialist <br>in competition aerodynamics</p>
             </div>
 
             <div class="col-md-4 content_team">
-              <img src="./img/team-2.jpg" class="img-fluid" alt="team 2 sp40">
+              <img src="./img/team/team-fran.webp" class="img-fluid" alt="team 2 sp40">
               <h3 class="arimo">francisco<br>orden</h3>
               <p>Co-founder - Iconic Auto Sports & SP40 Restomod</p>
             </div>
 
             <div class="col-md-4 content_team">
-              <img src="./img/team-3.jpg" class="img-fluid" alt="team 3 sp40">
+              <img src="./img/team/team-3.jpg" class="img-fluid" alt="team 3 sp40">
               <h3 class="arimo">Arturo<br>Arrebillaga</h3>
               <p>Co-founder - Iconic Auto Sports & SP40 Restomod</p>
             </div>

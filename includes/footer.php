@@ -10,20 +10,14 @@
         <div class="content col-md-6 col-lg-3 data">
           <p>
             All rights reserved &copy; <?= date('Y') ?><br>
-            SP40 by Iconic Auto Sports.<br>
+            SP40 Restomod Llc.<br>
             <a
               class="transition"
               rel="noopener"
               target="_blank"
               href="mailto:info@sp40restomod.com">info@sp40restomod.com
             </a><br>
-            <a
-              href="https://goo.gl/maps/HnY9i4uvbj9DcuTg9"
-              class="transition"
-              rel="noopener"
-              target="_blank">
-              Liniers 1328, San Isidro - Buenos Aires
-            </a>
+            Miami, Florida, USA
           </p>
         </div>
 
@@ -34,8 +28,8 @@
                 <li><a class="transition" href="#presentation">Presentation</a></li>
                 <li><a class="transition btn_nav_desktop" href="#concept_desktop">Concept</a></li>
                 <li><a class="transition btn_nav_mobile" href="#concept_mobile">Concept</a></li>
-                <li><a class="transition" href="#about">About us</a></li>
-                <li><a class="transition" href="#gallery">Gallery</a></li>
+                <li><a class="transition" href="#about-second-col">About us</a></li>
+                <li><a class="transition" href="#carouselHomeControls">Gallery</a></li>
               </ul>
             </div>
 

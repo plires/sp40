@@ -13,23 +13,23 @@
 }
 
 .slides_home #slide_1 {
-  background: url("../img/slide-1-mobile.webp");
+  background: url("../img/slide/slide-1-mobile.webp");
 }
 
 .slides_home #slide_2 {
-  background: url("../img/slide-2-mobile.webp");
+  background: url("../img/slide/slide-2-mobile.webp");
 }
 
 .slides_home #slide_3 {
-  background: url("../img/slide-3-mobile.webp");
+  background: url("../img/slide/slide-3-mobile.webp");
 }
 
 .slides_home #slide_4 {
-  background: url("../img/slide-4-mobile.webp");
+  background: url("../img/slide/slide-4-mobile.webp");
 }
 
 .slides_home #slide_5 {
-  background: url("../img/slide-5-mobile.webp");
+  background: url("../img/slide/slide-5-mobile.webp");
 }
 
 .slides_home .carousel-control-prev,
@@ -318,6 +318,16 @@
 }
 /* About end */
 
+/* History */
+.history {
+  margin-bottom: 0 !important;
+}
+
+.history .data {
+  padding-bottom: 0;
+}
+/* History end */
+
 /* Team */
 .team {
   margin-bottom: 30px;
@@ -382,7 +392,7 @@
   background-position: 50% 50% !important;
   padding-top: 60px;
   padding-bottom: 60px;
-  background: url("../img/background.jpg");
+  background: url("../img/background.webp");
 }
 
 .lauch .content {
@@ -468,23 +478,23 @@
   }
 
   .slides_home #slide_1 {
-    background: url("../img/slide-1.webp");
+    background: url("../img/slide/slide-1.webp");
   }
 
   .slides_home #slide_2 {
-    background: url("../img/slide-2.webp");
+    background: url("../img/slide/slide-2.webp");
   }
 
   .slides_home #slide_3 {
-    background: url("../img/slide-3.webp");
+    background: url("../img/slide/slide-3.webp");
   }
 
   .slides_home #slide_4 {
-    background: url("../img/slide-4.webp");
+    background: url("../img/slide/slide-4.webp");
   }
 
   .slides_home #slide_5 {
-    background: url("../img/slide-5.webp");
+    background: url("../img/slide/slide-5.webp");
   }
 
   .slides_home h1,
@@ -515,6 +525,22 @@
     height: 100%;
   }
   /* Gallery end */
+
+  /* History */
+  .history .carousel-caption {
+    background: #000000;
+    background: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 0) 100%
+    );
+    width: 100%;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    padding-bottom: 2.25rem;
+  }
+  /* History end */
 
   /* Team */
   .team h2 {
@@ -601,6 +627,10 @@
   /* Features Mobile end */
 
   /* Features Desktop */
+  .features_desktop .franja {
+    background: black;
+  }
+
   .features_desktop .logoSp40Speed {
     width: 150px;
   }
@@ -619,7 +649,7 @@
 
   .features_desktop .img {
     position: relative;
-    background: url("../img/features.webp");
+    background: url("../img/features/features-sm.webp");
     background-position: 50% 50%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -654,7 +684,7 @@
     position: absolute;
     top: 0;
     left: 0;
-    background: url("../img/btn-more.png");
+    background: url("../img/features/btn-more.png");
     background-position: 50% 50%;
     width: 25px;
     height: 25px;
@@ -711,18 +741,18 @@
   }
 
   .features_desktop .btn_suspension {
-    top: 48%;
-    left: 9%;
+    top: 49%;
+    left: 13%;
   }
 
   .features_desktop .btn_brakes {
-    top: 64%;
-    left: 12%;
+    top: 61%;
+    left: 16.3%;
   }
 
   .features_desktop .btn_exhaust {
-    top: 69%;
-    left: 66%;
+    top: 66%;
+    left: 64%;
   }
 
   .features_desktop .btn_wheels {
@@ -749,10 +779,6 @@
     align-items: flex-start;
   }
 
-  .about .data {
-    padding-right: 30px;
-  }
-
   .about .data h2 {
     margin-bottom: 30px;
   }
@@ -774,17 +800,10 @@
     height: 100%;
   }
 
-  .about .row:last-child .data {
-    order: 1;
-    padding-right: calc(var(--bs-gutter-x) * 0.5);
-    padding-left: 30px;
-    padding-bottom: 0;
+  .about .data {
+    padding-bottom: 40px;
   }
 
-  .about .row:last-child .img {
-    order: 0;
-    padding-bottom: 0;
-  }
   /* About end */
 
   /* Team */
@@ -841,10 +860,6 @@
   /* Features Desktop end */
 
   /* About */
-  .about .data {
-    padding-right: 100px;
-  }
-
   .about .data h2 {
     letter-spacing: 0.4rem;
   }
@@ -852,17 +867,6 @@
   .about .data p {
     margin-bottom: 30px;
     font-size: 1.15rem;
-  }
-
-  .about .row:last-child .data {
-    padding-left: 150px;
-    padding-right: 60px;
-  }
-
-  .about .row:last-child .data {
-    padding-left: 100px;
-    padding-right: 60px;
-    padding-bottom: 20px;
   }
 
   .about .row:last-child .data p {
@@ -1012,10 +1016,6 @@
   /* Slide Home end */
 
   /* Features Desktop */
-  .features_desktop .img {
-    height: 950px;
-  }
-
   .features_desktop .img_featured {
     max-width: 230px;
   }
@@ -1030,44 +1030,14 @@
     height: 40px;
   }
 
-  .features_desktop .btn_engine {
-    top: 38%;
-    left: 21%;
-  }
-
-  .features_desktop .btn_transmision {
-    top: 57%;
-    left: 24%;
-  }
-
-  .features_desktop .btn_suspension {
-    top: 50%;
-    left: 4%;
-  }
-
-  .features_desktop .btn_brakes {
-    top: 64%;
-    left: 7%;
+  .features_desktop .btn_body {
+    top: 32%;
+    left: 41%;
   }
 
   .features_desktop .btn_exhaust {
     top: 70%;
-    left: 69%;
-  }
-
-  .features_desktop .btn_wheels {
-    top: 62%;
-    left: 81%;
-  }
-
-  .features_desktop .btn_body {
-    top: 37%;
-    left: 35%;
-  }
-
-  .features_desktop .btn_interior {
-    top: 39%;
-    left: 56%;
+    left: 64%;
   }
   /* Features Desktop end */
 }
