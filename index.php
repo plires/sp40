@@ -448,7 +448,7 @@
     <section data-aos="fade-up" class="container-fluid about history">
       <div class="row">
 
-        <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2 data">
+        <div class="col-lg-10 offset-lg-1 data">
           <h2 class="arimo">history</h2>
 
           <p>
@@ -486,24 +486,24 @@
             </div>
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="./img/history/slide-history-1.webp" class="d-block w-100" alt="slide 1 history sp40">
+                <img src="./img/history/slide-history-1-large.webp" class="d-block w-100" alt="slide 1 history sp40">
                 <div class="carousel-caption d-none d-md-block">
-                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</h5>
-                  <p>1931 Mercedes-Benz SSK Count Trossi Evocation</p>
+                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</h5>
+                  <p>1934 Ford 40 Special Speedster Boattail Evocation.</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="./img/history/slide-history-2.webp" class="d-block w-100" alt="slide 2 history sp40">
+                <img src="./img/history/slide-history-2-large.webp" class="d-block w-100" alt="slide 2 history sp40">
                 <div class="carousel-caption d-none d-md-block">
                   <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</h5>
                   <p>1952 Alfa Romeo DV C52 Fianchi Stretti Evocation </p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="./img/history/slide-history-3.webp" class="d-block w-100" alt="slide 3 history sp40">
+                <img src="./img/history/slide-history-3-large.webp" class="d-block w-100" alt="slide 3 history sp40">
                 <div class="carousel-caption d-none d-md-block">
-                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</h5>
-                  <p>1934 Ford 40 Special Speedster Boattail Evocation.</p>
+                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</h5>
+                  <p>1931 Mercedes-Benz SSK Count Trossi Evocation</p>
                 </div>
               </div>
             </div>
@@ -529,7 +529,7 @@
 
       <div data-aos="fade-up" id="about-second-col" class="row">
 
-        <div class="col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+        <div class="col-lg-10 offset-lg-1">
 
           <div class="data">
             <h2 class="arimo">about us</h2>
@@ -546,7 +546,7 @@
               The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.
             </p>
 
-            <img src="./img/about.webp" class="img-fluid" alt="about us sp40">
+            <img src="./img/about-large.webp" class="img-fluid" alt="about us sp40">
 
           </div>
 
