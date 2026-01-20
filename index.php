@@ -7,8 +7,8 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The SP40 is created by ICONIC Auto Sports, a Miami based low volume car.">
-  <title>SP40 BY ICONIC AUTO SPORTS</title>
+  <meta name="description" content="SP40 Restomod was founded by the same team behind Iconic Auto Sports, a low-volume car manufacturer established by Francisco Orden and Arturo Arrebillaga.">
+  <title>SP40 Restomod</title>
 
   <!-- Favicons -->
   <?php include('includes/favicon.php'); ?>
@@ -452,7 +452,7 @@
           <h2 class="arimo">history</h2>
 
           <p>
-            The SP40 is created by Iconic Auto Sports, a low-volume car manufacturer founded by Francisco Orden and Arturo Arrebillaga. Both are passionate about cars and set out to create something new— a place where people could find their dream, truly unique iconic car. By combining Arturo’s industrial engineering skills, Francisco’s classic car expertise, and a dedicated team of engineers, designers, metal-sheet artisans, and specialized mechanics, they earned three Autoclásica awards:
+            SP40 Restomod was founded by the same team behind Iconic Auto Sports, a low-volume car manufacturer established by Francisco Orden and Arturo Arrebillaga. Both are passionate about cars and set out to create something new— a place where people could find their dream, truly unique iconic car. By combining Arturo’s industrial engineering skills, Francisco’s classic car expertise, and a dedicated team of engineers, designers, metal-sheet artisans, and specialized mechanics, they earned three Autoclásica awards:
           </p>
 
           <p>
