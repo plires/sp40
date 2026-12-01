@@ -83,3 +83,8 @@ $RECYCLE.BIN/
 # SPAM logs
 /spam_logs/*
 !spam_logs/.htaccess
+# Local Docker env
+/docker/local.env
+
+# Agent skill registry cache
+/.atl/

@@ -1,0 +1,45 @@
+services:
+  app:
+    build: ./docker/php
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+      # Local config, kept apart from the production .env
+      - ./docker/local.env:/var/www/html/.env:ro
+    depends_on:
+      assets:
+        condition: service_completed_successfully
+      mailpit:
+        condition: service_started
+
+  # One-shot: installs front-end libs served from ./node_modules
+  assets:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sh -c "[ -d node_modules/bootstrap ] || npm ci"
+
+  mailpit:
+    image: axllent/mailpit:v1.21
+    ports:
+      - "8025:8025" # web UI
+      - "1025:1025" # SMTP
+
+  # Not used by the current code; start with: docker compose --profile db up
+  mysql:
+    image: mysql:8.0
+    profiles: ["db"]
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: sp40
+      MYSQL_USER: sp40
+      MYSQL_PASSWORD: sp40
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
