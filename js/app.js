@@ -101,7 +101,7 @@ $("#send").click(function (event) {
 
     grecaptcha.ready(function () {
       grecaptcha
-        .execute("6LflZIofAAAAAOuuw2MHK9vwm6RxVWo7c-v-tVIL", {
+        .execute(window.RECAPTCHA_KEY_SITE, {
           action: "validarFormulario",
         })
         .then(function (token) {
