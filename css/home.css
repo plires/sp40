@@ -1104,14 +1104,15 @@
 
 .technical .img img {
   width: 100%;
-  height: 100%;
+  height: 320px;
   object-fit: cover;
+  object-position: 50% 60%;
 }
 
 .technical .data {
   background: #3b302a;
   color: #f3f4f7;
-  padding: 40px 30px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1122,7 +1123,7 @@
   letter-spacing: 0.2rem;
   font-weight: 400;
   color: #f3f4f7;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 }
 
 .technical .data ul {
@@ -1133,7 +1134,7 @@
 
 .technical .data li {
   font-size: 0.95rem;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .technical .data li:last-child {
@@ -1159,8 +1160,19 @@
     margin-bottom: 100px;
   }
 
+  /* The photo fills the height set by the spec list instead of stretching the section */
+  .technical .img {
+    position: relative;
+  }
+
+  .technical .img img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+
   .technical .data {
-    padding: 60px;
+    padding: 45px 50px;
   }
 
   .technical .data h2 {
@@ -1168,8 +1180,8 @@
   }
 
   .technical .data li {
-    font-size: 1.1rem;
-    margin-bottom: 16px;
+    font-size: 1.05rem;
+    margin-bottom: 10px;
   }
 }
 /* Content sections end */
