@@ -533,7 +533,7 @@
               Inspired by the flowing lines of the Streamline Moderne era, SP40 brings sculpture and engineering together in a distinctive design. Beneath its timeless silhouette lie a purpose-built chassis, a naturally aspirated V8, a manual transmission, and a handcrafted carbon-fiber body.
             </p>
             <p>
-              Individually commissioned. Limited to 40 examples worldwide.
+              <strong>Individually commissioned. Limited to 40 examples worldwide.</strong>
             </p>
 
             <img src="./img/about-large.webp" class="img-fluid" alt="SP40 Speedster front three-quarter view">
@@ -568,7 +568,7 @@
               Engineering delivers precision, performance and reliability. The human touch gives each automobile its individual character.
             </p>
             <p>
-              Precision in every component. Art in every detail.
+              <strong>Precision in every component. Art in every detail.</strong>
             </p>
 
             <div class="row g-3 photo-pair">
@@ -609,7 +609,9 @@
               Every SP40 is accompanied by its own bespoke book, documenting its individual manufacturing journey through photographs and detailed descriptions, alongside the history of Ford, the original Edsel Ford Speedster, and the heritage of the atelier and SP40.
             </p>
             <p>
-              Forty examples. Forty individual expressions. Each one uniquely yours.
+              <strong>
+                Forty examples. Forty individual expressions. Each one uniquely yours.
+              </strong>
             </p>
           </div>
 
