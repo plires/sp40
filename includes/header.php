@@ -21,11 +21,15 @@
       <li>
         <img class="logo_menu" src="./img/logo-menu.png" alt="logo menu sp40">
       </li>
-      <li><a class="arimo transition" href="#presentation" onclick="menuToggle()">Presentation</li></a>
-      <li class="btn_nav_desktop"><a class="arimo transition" href="#concept_desktop" onclick="menuToggle()">Concept</li></a>
-      <li class="btn_nav_mobile"><a class="arimo transition" href="#concept_mobile" onclick="menuToggle()">Concept</li></a>
-      <li><a class="arimo transition" href="#about" onclick="menuToggle()">About us</li></a>
-      <li><a class="arimo transition" href="#gallery" onclick="menuToggle()">Gallery</li></a>
+      <li><a class="arimo transition" href="#presentation" onclick="menuToggle()">About us</a></li>
+      <li class="btn_nav_desktop"><a class="arimo transition" href="#concept_desktop" onclick="menuToggle()">Concept</a></li>
+      <li class="btn_nav_mobile"><a class="arimo transition" href="#concept_mobile" onclick="menuToggle()">Concept</a></li>
+      <li><a class="arimo transition" href="#gallery" onclick="menuToggle()">Gallery</a></li>
+      <li><a class="arimo transition" href="#history" onclick="menuToggle()">History</a></li>
+      <li><a class="arimo transition" href="#design" onclick="menuToggle()">Design</a></li>
+      <li><a class="arimo transition" href="#engineering" onclick="menuToggle()">Engineering</a></li>
+      <li><a class="arimo transition" href="#bespoke" onclick="menuToggle()">Bespoke</a></li>
+      <li><a class="arimo transition" href="#technical-data" onclick="menuToggle()">Technical data</a></li>
       <li>
         <div class="icons">
           <a class="transition" href="<?= RRSS_FACEBOOK ?>" target="_blank" rel="noopener noreferrer">
@@ -33,9 +37,6 @@
           </a>
           <a class="transition" href="<?= RRSS_INSTAGRAM ?>" target="_blank" rel="noopener noreferrer">
             <i class="transition fa-brands fa-instagram"></i>
-          </a>
-          <a class="transition" href="<?= RRSS_LINKEDIN ?>" target="_blank" rel="noopener noreferrer">
-            <i class="transition fa-brands fa-linkedin"></i>
           </a>
           <a class="transition" href="<?= RRSS_YOUTUBE ?>" target="_blank" rel="noopener noreferrer">
             <i class="transition fa-brands fa-youtube"></i>
