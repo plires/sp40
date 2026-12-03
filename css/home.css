@@ -431,6 +431,106 @@
 }
 /* Launch end */
 
+/* Content sections */
+.presentation {
+  background: #e3e3e3;
+}
+
+.presentation .data {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.presentation .section-title,
+.about .data h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-weight: 400;
+}
+
+.section-subtitle {
+  font-family: "Bitter", serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  color: #5b5b5f;
+  margin-bottom: 20px;
+}
+
+.section-lead {
+  font-style: italic;
+}
+
+.about .data .awards {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 1rem;
+}
+
+.about .data .awards li {
+  margin-bottom: 6px;
+}
+
+#design,
+#engineering {
+  margin-bottom: 0 !important;
+}
+
+.about .data .photo-pair {
+  margin-top: 10px;
+}
+
+.about .data .photo-pair img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.technical {
+  margin-bottom: 60px;
+}
+
+.technical .img img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+
+.technical .data {
+  background: #3b302a;
+  color: #f3f4f7;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.technical .data h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-weight: 400;
+  color: #f3f4f7;
+  margin-bottom: 20px;
+}
+
+.technical .data ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.technical .data li {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.technical .data li:last-child {
+  margin-bottom: 0;
+}
+/* Content sections end */
+
 /* MEDIA QUERIES */
 @media (min-width: 576px) {
   /* Slide Home */
@@ -829,6 +929,50 @@
     margin-bottom: 100px;
   }
   /* Launch end */
+
+  /* Content sections */
+  .presentation .data {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .section-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  .about .data .awards li {
+    font-size: 1.15rem;
+  }
+
+  .technical {
+    margin-bottom: 100px;
+  }
+
+  /* The photo fills the height set by the spec list instead of stretching the section */
+  .technical .img {
+    position: relative;
+  }
+
+  .technical .img img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+
+  .technical .data {
+    padding: 145px 50px;
+  }
+
+  .technical .data h2 {
+    letter-spacing: 0.4rem;
+  }
+
+  .technical .data li {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+  }
+  /* Content sections end */
 }
 
 @media (min-width: 1200px) {
@@ -860,10 +1004,6 @@
   /* Features Desktop end */
 
   /* About */
-  .about .data h2 {
-    letter-spacing: 0.4rem;
-  }
-
   .about .data p {
     margin-bottom: 30px;
     font-size: 1.15rem;
@@ -1042,146 +1182,8 @@
   /* Features Desktop end */
 }
 
-/* Content sections (Dec 2026) */
-.presentation {
-  background: #e3e3e3;
-}
-
-.presentation .data {
-  padding-top: 40px;
-  padding-bottom: 40px;
-}
-
-.presentation .section-title,
-.about .data h2 {
-  text-transform: uppercase;
-  letter-spacing: 0.2rem;
-  font-weight: 400;
-}
-
-.section-subtitle {
-  font-family: "Bitter", serif;
-  font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: 0.15rem;
-  text-transform: uppercase;
-  color: #5b5b5f;
-  margin-bottom: 20px;
-}
-
-.section-lead {
-  font-style: italic;
-}
-
-.about .data .awards {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 1rem;
-}
-
-.about .data .awards li {
-  margin-bottom: 6px;
-}
-
-#design,
-#engineering {
-  margin-bottom: 0 !important;
-}
-
-.about .data .photo-pair {
-  margin-top: 10px;
-}
-
-.about .data .photo-pair img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.technical {
-  margin-bottom: 60px;
-}
-
-.technical .img img {
-  width: 100%;
-  height: 320px;
-  object-fit: cover;
-  object-position: 50% 60%;
-}
-
-.technical .data {
-  background: #3b302a;
-  color: #f3f4f7;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.technical .data h2 {
-  text-transform: uppercase;
-  letter-spacing: 0.2rem;
-  font-weight: 400;
-  color: #f3f4f7;
-  margin-bottom: 20px;
-}
-
-.technical .data ul {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 0;
-}
-
-.technical .data li {
-  font-size: 0.95rem;
-  margin-bottom: 8px;
-}
-
-.technical .data li:last-child {
-  margin-bottom: 0;
-}
-
-@media (min-width: 992px) {
-  .presentation .data {
-    padding-top: 60px;
-    padding-bottom: 60px;
-  }
-
-  .section-subtitle {
-    font-size: 1.1rem;
-    margin-bottom: 30px;
-  }
-
-  .about .data .awards li {
-    font-size: 1.15rem;
-  }
-
-  .technical {
-    margin-bottom: 100px;
-  }
-
-  /* The photo fills the height set by the spec list instead of stretching the section */
-  .technical .img {
-    position: relative;
-  }
-
-  .technical .img img {
-    position: absolute;
-    inset: 0;
-    height: 100%;
-  }
-
+@media (min-width: 1700px) {
   .technical .data {
-    padding: 45px 50px;
-  }
-
-  .technical .data h2 {
-    letter-spacing: 0.4rem;
-  }
-
-  .technical .data li {
-    font-size: 1.05rem;
-    margin-bottom: 10px;
+    padding: 200px 50px;
   }
 }
-/* Content sections end */
