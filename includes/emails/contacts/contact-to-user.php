@@ -443,7 +443,7 @@
             <tr>
                 <td style="vertical-align: middle;">
 
-                    <img src="https://sp40restomod.com/img/header-email.jpg" style="margin:0; padding:0; border:none; display:block; width: 100%; height: auto;" border="0" alt="header" />
+                    <img src="{base}img/header-email.jpg" style="margin:0; padding:0; border:none; display:block; width: 100%; height: auto;" border="0" alt="header" />
 
                 </td>
             </tr>
@@ -525,19 +525,15 @@
                 <td align="center" style="background-color: #FFFFFF;padding: 10px;">
 
                     <a target="_blank" rel="noopener noreferrer" href="{facebook}">
-                        <img src="https://sp40restomod.com/img/facebook.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="facebook" />
+                        <img src="{base}img/facebook.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="facebook" />
                     </a>
 
                     <a target="_blank" rel="noopener noreferrer" href="{instagram}">
-                        <img src="https://sp40restomod.com/img/instagram.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="instagram" />
-                    </a>
-
-                    <a target="_blank" rel="noopener noreferrer" href="{linkedin}">
-                        <img src="https://sp40restomod.com/img/linkedin.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="linkedin" />
+                        <img src="{base}img/instagram.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="instagram" />
                     </a>
 
                     <a target="_blank" rel="noopener noreferrer" href="{youtube}">
-                        <img src="https://sp40restomod.com/img/youtube.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="youtube" />
+                        <img src="{base}img/youtube.png" style="margin:0; margin-right: 20px; padding:0; border:none; display:inline-block; width: 32px; height: auto;" border="0" alt="youtube" />
                     </a>
 
                 </td>

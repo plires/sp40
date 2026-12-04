@@ -25,11 +25,15 @@
           <div class="row">
             <div class="col-md-6">
               <ul>
-                <li><a class="transition" href="#presentation">Presentation</a></li>
+                <li><a class="transition" href="#presentation">About us</a></li>
                 <li><a class="transition btn_nav_desktop" href="#concept_desktop">Concept</a></li>
                 <li><a class="transition btn_nav_mobile" href="#concept_mobile">Concept</a></li>
-                <li><a class="transition" href="#about-second-col">About us</a></li>
-                <li><a class="transition" href="#carouselHomeControls">Gallery</a></li>
+                <li><a class="transition" href="#gallery">Gallery</a></li>
+                <li><a class="transition" href="#history">History</a></li>
+                <li><a class="transition" href="#design">Design</a></li>
+                <li><a class="transition" href="#engineering">Engineering</a></li>
+                <li><a class="transition" href="#bespoke">Bespoke</a></li>
+                <li><a class="transition" href="#technical-data">Technical data</a></li>
               </ul>
             </div>
 
@@ -49,11 +53,6 @@
             <li>
               <a class="transition" href="<?= RRSS_INSTAGRAM ?>" rel="noopener" target="_blank">
                 <i class="fa-brands fa-instagram-square"></i>
-              </a>
-            </li>
-            <li>
-              <a class="transition" href="<?= RRSS_LINKEDIN ?>" rel="noopener" target="_blank">
-                <i class="fa-brands fa-linkedin"></i>
               </a>
             </li>
             <li>

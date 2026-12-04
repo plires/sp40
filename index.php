@@ -48,8 +48,8 @@
               <div id="slide_1" class="carousel-item active">
                 <div class="content">
                   <h1>
-                    Inspired by American muscle<br>
-                    <span>and European design</span>
+                    Art &amp; Engineering<br>
+                    <span>Conceived as one.</span>
                   </h1>
                 </div>
               </div>
@@ -57,8 +57,8 @@
               <div id="slide_2" class="carousel-item">
                 <div class="content">
                   <h2>
-                    Inspired by American muscle<br>
-                    <span>and European design</span>
+                    Art &amp; Engineering<br>
+                    <span>Conceived as one.</span>
                   </h2>
                 </div>
               </div>
@@ -66,8 +66,8 @@
               <div id="slide_3" class="carousel-item">
                 <div class="content">
                   <h2>
-                    Inspired by American muscle<br>
-                    <span>and European design</span>
+                    Art &amp; Engineering<br>
+                    <span>Conceived as one.</span>
                   </h2>
                 </div>
               </div>
@@ -75,8 +75,8 @@
               <div id="slide_4" class="carousel-item">
                 <div class="content">
                   <h2>
-                    Inspired by American muscle<br>
-                    <span>and European design</span>
+                    Art &amp; Engineering<br>
+                    <span>Conceived as one.</span>
                   </h2>
                 </div>
               </div>
@@ -84,8 +84,8 @@
               <div id="slide_5" class="carousel-item">
                 <div class="content">
                   <h2>
-                    Inspired by American muscle<br>
-                    <span>and European design</span>
+                    Art &amp; Engineering<br>
+                    <span>Conceived as one.</span>
                   </h2>
                 </div>
               </div>
@@ -118,14 +118,19 @@
           <img class="img-fluid logo" src="./img/presentation-logo.webp" alt="logo concept sp40">
 
           <div>
-            <h3>We love classic cars.</h3>
-            <p>
-              Everything about them, the curves, the design, the feeling of riding history, but many times the sweet & souer sensation invades all these beautiful emotions when clogged carburators, worn contact breaker points, spark plug stucks or simply fatigued spare parts not working frustrates the dreamed road trip or ride in our classic car. So we created the SP40 Restomod, a unique car that combines the best of both worlds. Modern technology and the elegance of a classic.
+            <h2 class="arimo section-title">about us</h2>
+            <h3 class="section-subtitle">Our philosophy. Our vision.</h3>
+            <p class="section-lead">
+              Driving is more than transportation. It is an experience worth preserving.
             </p>
-
-            <h4>How did we do this?</h4>
             <p>
-              Inspired by our award winning 1934 Ford 40 Special Speedster Boattail we designed a powerful, attractive and functional car. We took the lines and the design of the original model and developed it together with the best technologies in motoration, electronics, chassis and supreme body construction
+              In an era increasingly defined by automation and digitalization, SP40 was born from a different philosophy: to celebrate the art of driving in its purest form. Founded by Arturo Arrebillaga and Francisco Orden, SP40 brings together timeless automotive design, contemporary engineering, and a passion for the emotional connection between driver and machine.
+            </p>
+            <p>
+              We believe the spirit of a classic deserves to live on, not frozen in time, but reimagined for a new era. We do not restore the past—we reinterpret it. Our creations are conceived from a blank canvas, combining the character of iconic designs with modern technology and a distinctive identity of their own.
+            </p>
+            <p>
+              SP40 is where heritage, innovation, and the pure pleasure of driving converge.
             </p>
           </div>
 
@@ -445,76 +450,57 @@
     <!-- Gallery end -->
 
     <!-- History -->
-    <section data-aos="fade-up" class="container-fluid about history">
+    <section data-aos="fade-up" id="history" class="container-fluid about history">
       <div class="row">
 
         <div class="col-lg-10 offset-lg-1 data">
           <h2 class="arimo">history</h2>
+          <h3 class="section-subtitle">A legacy of craftsmanship. A vision for the future.</h3>
 
           <p>
-            SP40 Restomod was founded by the same team behind Iconic Auto Sports, a low-volume car manufacturer established by Francisco Orden and Arturo Arrebillaga. Both are passionate about cars and set out to create something new— a place where people could find their dream, truly unique iconic car. By combining Arturo’s industrial engineering skills, Francisco’s classic car expertise, and a dedicated team of engineers, designers, metal-sheet artisans, and specialized mechanics, they earned three Autoclásica awards:
+            Our story begins with Iconic Auto Sports, the bespoke coachbuilding atelier we founded in Buenos Aires.
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</strong><br>
-            1931 Mercedes-Benz SSK Count Trossi Evocation
+            Combining engineering expertise, a passion for historic automobiles, and the craftsmanship of our dedicated team, we earned three consecutive awards for Best Argentine Automotive Craftsmanship at Autoclásica:
+          </p>
+
+          <ul class="awards">
+            <li><strong>2016</strong> — Mercedes-Benz SSK Count Trossi</li>
+            <li><strong>2017</strong> — Alfa Romeo Disco Volante Fianchi Stretti</li>
+            <li><strong>2018</strong> — 1934 Ford Model 40 Special Speedster</li>
+          </ul>
+
+          <p>
+            The third award marked a turning point in our journey. Creating our interpretation of Edsel Ford's legendary Speedster inspired us to pursue a new ambition: to go beyond recreating automotive history and conceive an entirely new automobile.
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</strong><br>
-            1952 Alfa Romeo DV C52 Fianchi Stretti Evocation
+            To further strengthen our engineering capabilities, we brought renowned chassis designer Pedro Campo into our technical team, adding his extensive expertise in chassis design and vehicle development.
           </p>
 
           <p>
-            <strong>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</strong><br>
-            1934 Ford 40 Special Speedster Boattail Evocation
+            In 2021, we obtained factory homologation in Argentina under Law 26.938 and our World Manufacturer Identifier (WMI), issued by the Society of Automotive Engineers (SAE) in accordance with ISO 3780. In 2023, the SP40 successfully completed its national homologation tests, including structural resistance, slalom, and braking evaluations, obtaining approval for registration and road use in Argentina.
           </p>
 
           <p>
-            Winning the award with the 1934 Ford 40 Special Speedster Boattail sparked the desire to create their own SP40 Restomod Speedster. To build this car, every single component had to be designed and fabricated individually. This marked the beginning of their journey—going back to the roots by blending classic American muscle with European design elegance.
+            That ambition became the SP40 Speedster, the culmination of our coachbuilding heritage, specialized engineering expertise, and distinctly independent design philosophy.
           </p>
 
           <p>
             To learn more about the original 1934 Ford Model 40 Special Speedster Boattail <a class="transition" href="https://www.motortrend.com/vehicle-genres/12q3-1934-ford-model-40-special-speedster/" rel="noopener" target="_blank">CLICK HERE</a>
           </p>
 
-          <div id="carouselHistoryCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
-            <div class="carousel-indicators">
-              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-              <button type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            </div>
+          <div class="carousel history-photo">
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="./img/history/slide-history-1-large.webp" class="d-block w-100" alt="slide 1 history sp40">
+                <img src="./img/history/slide-history-1-large.webp" class="d-block w-100" alt="1934 Ford Model 40 Special Speedster at Autoclásica 2018">
                 <div class="carousel-caption d-none d-md-block">
                   <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2018</h5>
                   <p>1934 Ford 40 Special Speedster Boattail Evocation.</p>
                 </div>
               </div>
-              <div class="carousel-item">
-                <img src="./img/history/slide-history-2-large.webp" class="d-block w-100" alt="slide 2 history sp40">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2017</h5>
-                  <p>1952 Alfa Romeo DV C52 Fianchi Stretti Evocation </p>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="./img/history/slide-history-3-large.webp" class="d-block w-100" alt="slide 3 history sp40">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Best Argentinian Handcrafted Coachbuilders - Autoclásica 2016</h5>
-                  <p>1931 Mercedes-Benz SSK Count Trossi Evocation</p>
-                </div>
-              </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselHistoryCaptions" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
           </div>
 
         </div>
@@ -524,35 +510,144 @@
     </section>
     <!-- History end -->
 
-    <!-- About Us -->
-    <section id="about" class="container-fluid about">
+    <!-- Design & Inspiration -->
+    <section id="design" class="container-fluid about">
 
       <div data-aos="fade-up" id="about-second-col" class="row">
 
         <div class="col-lg-10 offset-lg-1">
 
           <div class="data">
-            <h2 class="arimo">about us</h2>
-            <p>
-              In an era of autonomous and digitalized cars, SP40 Restomod LLC was founded in 2023 with a clear purpose: to preserve the soul of analog, hand-crafted machines. Restomods allow the timeless beauty of classic design to coexist with modern performance and reliability. While purists may prefer untouched restorations, we honor history by creating something new—without compromising its legacy.
+            <h2 class="arimo">design &amp; inspiration</h2>
+            <h3 class="section-subtitle">The art of driving, reimagined.</h3>
+            <p class="section-lead">
+              Some cars are built to move us. Others are created to make us feel.
             </p>
             <p>
-              SP40 Restomod specializes in exclusive restomod automobiles, merging exceptional craftsmanship with contemporary engineering. Our mission is to deliver vehicles that blend elegance, emotion, and precision for a driving experience rooted in pure pleasure. Each car is a bespoke piece, crafted for collectors who value rarity, artistry, and authenticity.
+              In 1934, Edsel Ford envisioned a one-of-a-kind Speedster, blending European-inspired elegance with the pioneering spirit of American engineering.
             </p>
             <p>
-              Design and innovation define SP40’s identity. Every component reflects a fusion of technical mastery and artistic intent, shaping a new aesthetic language for modern enthusiasts. Inspired by the belief that an automobile can be both a machine and a work of art, we create vehicles that are timeless and unmistakably unique.
+              Nearly a century later, that vision inspired the creation of the SP40 Speedster: not a reproduction of the past, but a contemporary reimagination of its spirit.
             </p>
             <p>
-              The story begins with the SP40 Speedster—our first expression of this vision. Speedsters have long symbolized freedom, beauty in motion, and emotion in simplicity. The SP40 continues that legacy, where heritage and modern engineering unite in a single sculptural form. Known simply as the SP40, every future variant will preserve this spirit—an enduring emblem of exclusivity and the pure art of driving.
+              Inspired by the flowing lines of the Streamline Moderne era, SP40 brings sculpture and engineering together in a distinctive design. Beneath its timeless silhouette lie a purpose-built chassis, a naturally aspirated V8, a manual transmission, and a handcrafted carbon-fiber body.
+            </p>
+            <p>
+              <strong>Individually commissioned. Limited to 40 examples worldwide.</strong>
             </p>
 
-            <img src="./img/about-large.webp" class="img-fluid" alt="about us sp40">
+            <img src="./img/about-large.webp" class="img-fluid" alt="SP40 Speedster front three-quarter view">
 
           </div>
 
         </div>
+      </div>
     </section>
-    <!-- About Us end -->
+    <!-- Design & Inspiration end -->
+
+    <!-- Engineering & Craftsmanship -->
+    <section id="engineering" class="container-fluid about">
+
+      <div data-aos="fade-up" class="row">
+
+        <div class="col-lg-10 offset-lg-1">
+
+          <div class="data">
+            <h2 class="arimo">engineering &amp; craftsmanship</h2>
+            <h3 class="section-subtitle">Where precision meets passion.</h3>
+            <p class="section-lead">
+              True craftsmanship cannot be rushed.
+            </p>
+            <p>
+              Each SP40 represents twelve months of dedicated work, bringing together modern engineering, traditional coachbuilding and meticulous hand craftsmanship.
+            </p>
+            <p>
+              From its Purpose-built spaceframe chassis to its sculpted carbon-fiber body, every element is conceived as part of a coherent whole, where form and function are inseparable.
+            </p>
+            <p>
+              Engineering delivers precision, performance and reliability. The human touch gives each automobile its individual character.
+            </p>
+            <p>
+              <strong>Precision in every component. Art in every detail.</strong>
+            </p>
+
+            <div class="row g-3 photo-pair">
+              <div class="col-md-6">
+                <img src="./img/sections/foto-1.webp" class="img-fluid" alt="SP40 Ford Coyote V8 engine bay" loading="lazy">
+              </div>
+              <div class="col-md-6">
+                <img src="./img/sections/foto-2.webp" class="img-fluid" alt="SP40 cockpit with leather upholstery and wooden dashboard" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- Engineering & Craftsmanship end -->
+
+    <!-- Bespoke -->
+    <section id="bespoke" class="container-fluid about">
+
+      <div data-aos="fade-up" class="row">
+
+        <div class="col-lg-10 offset-lg-1">
+
+          <div class="data">
+            <h2 class="arimo">bespoke</h2>
+            <h3 class="section-subtitle">Your vision. Your SP40.</h3>
+            <p class="section-lead">
+              True exclusivity is owning something that could only belong to you.
+            </p>
+            <p>
+              Every SP40 is individually commissioned and tailored to its owner's vision. From body colors, anodized finishes, aluminum details, leather upholstery, carpeting, and dashboard materials to gearshift knobs crafted in selected woods or metals, every detail can be personalized.
+            </p>
+            <p>
+              Each car can also be configured according to its intended use, whether as a road-focused driver's car or with a more track-oriented setup.
+            </p>
+            <p>
+              Every SP40 is accompanied by its own bespoke book, documenting its individual manufacturing journey through photographs and detailed descriptions, alongside the history of Ford, the original Edsel Ford Speedster, and the heritage of the atelier and SP40.
+            </p>
+            <p>
+              <strong>
+                Forty examples. Forty individual expressions. Each one uniquely yours.
+              </strong>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- Bespoke end -->
+
+    <!-- Technical Data -->
+    <section data-aos="fade-up" id="technical-data" class="container-fluid technical">
+      <div class="row">
+
+        <div class="col-lg-5 offset-lg-1 p-0 img">
+          <img src="./img/sections/foto-3.webp" class="img-fluid" alt="SP40 Speedster side detail" loading="lazy">
+        </div>
+
+        <div class="col-lg-5 data">
+          <h2 class="arimo">technical data</h2>
+          <ul>
+            <li>Full carbon fiber body</li>
+            <li>Purpose built spaceframe chassis</li>
+            <li>Ford Coyote V8 +480hp</li>
+            <li>Limited slip differential</li>
+            <li>Brembo brakes: front 6 piston, rear 4 piston</li>
+            <li>Wheels: Front 20”x8.5” - Rear 20”x10”</li>
+            <li>5 speed manual gearbox</li>
+            <li>Dry weight 1190kg</li>
+            <li>Wheelbase 3,078mm (121.2 in)</li>
+            <li>Track width 2,000mm (78.74 in)</li>
+            <li>Weight distribution: 46% front - 54% rear</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+    <!-- Technical Data end -->
 
     <!-- Team -->
     <section data-aos="fade-up" class="container-fluid team">
@@ -618,7 +713,8 @@
 
   <script src="./node_modules/jquery/dist/jquery.min.js"></script>
   <script type="text/javascript" src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
-  <script src="https://www.google.com/recaptcha/api.js?render=<?= RECAPTCHA_KEY_SITE ?>"></script>
+  <script>window.RECAPTCHA_KEY_SITE = <?= json_encode(RECAPTCHA_KEY_SITE) ?>;</script>
+  <script src="https://www.google.com/recaptcha/api.js?render=<?= urlencode(RECAPTCHA_KEY_SITE) ?>"></script>
   <script type="text/javascript" src="./node_modules/aos/dist/aos.js"></script>
   <script src="./node_modules/popover-plugin/dist/popover.min.js"></script>
   <script src="./node_modules/jquery-easing/dist/jquery.easing.1.3.umd.min.js"></script>
