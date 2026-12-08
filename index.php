@@ -133,31 +133,6 @@
               SP40 is where heritage, innovation, and the pure pleasure of driving converge.
             </p>
           </div>
-
-          <div class="barra first">
-            <div class="up">
-              <h5>classic</h5>
-              <h5>100%</h5>
-            </div>
-            <div class="complete"></div>
-          </div>
-
-          <div class="barra">
-            <div class="up">
-              <h5>modern</h5>
-              <h5>100%</h5>
-            </div>
-            <div class="complete"></div>
-          </div>
-
-          <div class="barra">
-            <div class="up">
-              <h5>carbon fiber body</h5>
-              <h5>100%</h5>
-            </div>
-            <div class="complete"></div>
-          </div>
-
         </div>
 
         <div class="col-lg-6 img">
@@ -184,7 +159,7 @@
                     Coyote V8 - 5.0L Engine
                   </p>
                   <div class="numbers">
-                    <p class="number_a">+460<span>horsepower</span></p>
+                    <p class="number_a">+480<span>horsepower</span></p>
                     <p class="number_b">+420<span>LB-FT TORQUE</span></p>
                   </div>
                 </div>
@@ -530,10 +505,14 @@
               Nearly a century later, that vision inspired the creation of the SP40 Speedster: not a reproduction of the past, but a contemporary reimagination of its spirit.
             </p>
             <p>
-              Inspired by the flowing lines of the Streamline Moderne era, SP40 brings sculpture and engineering together in a distinctive design. Beneath its timeless silhouette lie a purpose-built chassis, a naturally aspirated V8, a manual transmission, and a handcrafted carbon-fiber body.
+              Inspired by the flowing lines of the Streamline Moderne era, SP40 brings sculpture and engineering together in a distinctive design. Beneath its timeless silhouette lie a purpose-built <strong>spaceframe</strong> chassis, a naturally aspirated V8, a manual transmission, and a handcrafted carbon-fiber body.
             </p>
             <p>
               <strong>Individually commissioned. Limited to 40 examples worldwide.</strong>
+            </p>
+
+            <p>
+              Discover the SP40 Speedster in motion.  Watch the exclusive MotorTrend Driving Impression <a class="transition" href="https://www.youtube.com/watch?v=5bCCwPl2Sfc&list=PLUDKkY9yTmcE" rel="noopener" target="_blank">CLICK HERE</a>
             </p>
 
             <img src="./img/about-large.webp" class="img-fluid" alt="SP40 Speedster front three-quarter view">
