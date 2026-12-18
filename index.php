@@ -132,6 +132,10 @@
             <p>
               SP40 is where heritage, innovation, and the pure pleasure of driving converge.
             </p>
+            <p>
+              Discover SP40 through our official film.
+              <a class="transition" href="https://www.youtube.com/watch?v=ecobZBwRuPo&t=3s" rel="noopener" target="_blank">CLICK HERE</a>
+            </p>
           </div>
         </div>
 
@@ -273,7 +277,7 @@
           <div class="text-center franja pb-3 pt-3 mb-3">
             <img class="img-fluid logoSp40Speed" src="./img/sp40-speed.png" alt="logo sp40 + speed">
           </div>
-          <p class="subtitulo">Click <img src="./img/features/btn-more.png" class="d-inline icon" alt="button more samll sp40">buttons to see details</p>
+          <p class="subtitulo">Click <img src="./img/features/btn-more.png" class="d-inline icon" alt="button more small sp40">buttons to see details</p>
 
           <!-- Engine -->
           <div data-popover-target="#engine-popover-target" class="popover-ele btn_features btn_engine"></div>

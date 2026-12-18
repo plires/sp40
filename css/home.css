@@ -1,8 +1,4 @@
 /* Slide Home */
-.slides_home {
-  margin-bottom: 60px;
-}
-
 .slides_home .carousel-item {
   position: relative;
   background-repeat: no-repeat !important;
@@ -73,10 +69,6 @@
 /* Slide Home end */
 
 /* Presentacion */
-.presentation {
-  margin-bottom: 60px;
-}
-
 .presentation .data,
 .presentation .img {
   display: flex;
@@ -88,7 +80,6 @@
 .presentation .data {
   justify-content: space-around;
   align-items: flex-start;
-  margin-bottom: 30px;
 }
 
 .presentation .data .logo {
@@ -98,6 +89,14 @@
 
 .presentation .data p {
   font-size: 0.9rem;
+}
+
+.presentation .data p a:hover {
+  color: #444242;
+}
+.presentation .data p a {
+  color: #808080;
+  text-transform: uppercase;
 }
 
 .presentation .data .barra {
@@ -161,6 +160,13 @@
 }
 /* Presentacion end */
 
+/* concept_mobile */
+#concept_mobile {
+  background: #e3e3e3;
+  padding-top: 40px;
+}
+/* concept_mobile end */
+
 /* Features Desktop */
 .features_desktop,
 .btn_nav_desktop {
@@ -183,8 +189,8 @@
   width: 80%;
   text-align: center;
   text-transform: uppercase;
-  color: #babbbf;
-  border-bottom: solid 1px #babbbf;
+  color: #5f5f60;
+  border-bottom: solid 1px #5f5f60;
   font-size: 1.25rem;
   margin-top: 15px;
   padding-bottom: 5px;
@@ -193,7 +199,7 @@
 
 .features_mobile .content .description {
   text-align: left;
-  color: #babbbf;
+  color: #5f5f60;
   font-size: 0.85rem;
   width: 80%;
   margin-bottom: 0;
@@ -209,7 +215,7 @@
 }
 
 .features_mobile .content .numbers p {
-  color: #babbbf;
+  color: #5f5f60;
   font-size: 2rem;
   font-weight: 700;
   display: flex;
@@ -217,7 +223,7 @@
   justify-content: center;
   align-items: center;
   width: 50%;
-  border-right: solid 1px #babbbf;
+  border-right: solid 1px #5f5f60;
   margin-bottom: 0;
 }
 
@@ -226,7 +232,7 @@
 }
 
 .features_mobile .content .numbers span {
-  color: #babbbf;
+  color: #5f5f60;
   font-size: 0.75rem;
   font-weight: 400;
   text-transform: uppercase;
@@ -269,7 +275,6 @@
 
 /* About */
 .about {
-  margin-bottom: 60px;
   background: #e3e3e3;
 }
 
@@ -283,6 +288,11 @@
 .about .data {
   padding-top: 40px;
   padding-bottom: 40px;
+}
+
+#engineering .data {
+  padding-top: 0;
+  padding-bottom: 0;
 }
 
 .about .data h2 {
@@ -696,7 +706,16 @@
   }
   /* Slide Home end */
 
+  .history {
+    padding-top: 40px;
+  }
+
   /* Presentacion */
+  .presentation {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
   .presentation .data {
     margin-bottom: 0;
   }
@@ -946,7 +965,9 @@
   }
 
   .technical {
-    margin-bottom: 100px;
+    padding-top: 0;
+    padding-bottom: 60px;
+    background: #e3e3e3;
   }
 
   /* The photo fills the height set by the spec list instead of stretching the section */
@@ -1018,6 +1039,11 @@
   }
   /* About end */
 
+  .technical {
+    padding-top: 20px;
+    padding-bottom: 80px;
+  }
+
   /* Team */
   .team h2:before,
   .team h2:after {
@@ -1053,10 +1079,6 @@
 
 @media (min-width: 1400px) {
   /* Slide Home */
-  .slides_home {
-    margin-bottom: 100px;
-  }
-
   .slides_home .carousel-item {
     height: 810px;
   }
@@ -1076,7 +1098,8 @@
 
   /* Presentacion */
   .presentation {
-    margin-bottom: 100px;
+    padding-top: 80px;
+    padding-bottom: 80px;
   }
 
   .presentation .data {
@@ -1108,12 +1131,6 @@
     font-size: 1.25rem;
   }
   /* Gallery end */
-
-  /* About */
-  .about {
-    margin-bottom: 100px;
-  }
-  /* About end */
 
   /* Team */
   .team {
